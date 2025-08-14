@@ -5,4 +5,4 @@ app = Flask(__name__)
 
 @app.route("/")
 def index():
-    return "APIです"
+    return "自動デプロイされたAPIです"
